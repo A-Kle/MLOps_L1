@@ -1,1 +1,1 @@
-# MLOps_L1
+# MLOps basics
